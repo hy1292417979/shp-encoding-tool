@@ -1,0 +1,11 @@
+# Deny by default: preserve only reviewed product source, never local files, builds or user data.
+*
+!/app.py
+!/converter.py
+!/mx_update.py
+!/SHP编码转换.spec
+!/test_converter.py
+!/使用说明.txt
+!/README.md
+!/.gitignore
+!/.gitattributes
